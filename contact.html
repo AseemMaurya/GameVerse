@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #1a1a2e; color: #e0e0e0; padding-top: 90px; }
+        .gv-nav { background: rgba(25,25,42,.96); border: 1px solid rgba(255,255,255,.12); border-radius: 0 0 12px 12px; }
+        .gv-nav a { color: #fff; text-decoration: none; }
+        .gv-nav a:hover { color: #c4b5fd; }
+        .gv-mobile-links { background: rgba(25,25,42,.98); }
+        .gv-mobile-links a { display:block; padding:7px 0; }
+        .contact-form {
+            background-color: rgba(26, 26, 46, 0.8);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            max-width: 500px;
+            margin: 50px auto;
+        }
+        .form-control {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid #4a4e69;
+            color: #e0e0e0;
+        }
+        .form-control:focus {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-color: #6a4dff;
+            color: #ffffff;
+            box-shadow: 0 0 10px rgba(106, 77, 255, 0.5);
+        }
+        .btn-primary {
+            background-color: #6a4dff;
+            border-color: #6a4dff;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #5a3ddf;
+            border-color: #5a3ddf;
+        }
+        .modal-content {
+            background-color: #1a1a2e;
+            color: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+<nav class="gv-nav fixed top-0 left-0 w-full z-50 glassmorphic-card" aria-label="Main navigation">
+  <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+    <a href="index.html" class="flex items-center" aria-label="GameVerse home"><img src="assets/images/logo.png" alt="GameVerse Logo" class="h-12 px-3"></a>
+    <div class="gv-nav-links hidden md:flex items-center space-x-6">
+      <a href="index.html" class="text-white hover:text-purple-300 transition">Home</a>
+      <a href="about.html" class="text-white hover:text-purple-300 transition">About</a>
+      <a href="games.html" class="text-white hover:text-purple-300 transition">Games</a>
+      <a href="shop.html" class="text-white hover:text-purple-300 transition">Shop</a>
+      <a href="contact.html" class="text-white hover:text-purple-300 transition">Contact</a>
+      <a href="tournaments.html" class="text-white hover:text-purple-300 transition">Tournaments</a>
+      <a href="login.php" class="bg-purple-600 text-white px-4 py-2 rounded-full hover:bg-purple-700 transition">Login</a>
+    </div>
+    <button type="button" class="gv-menu-toggle md:hidden text-white p-2" aria-expanded="false" aria-label="Open navigation menu">
+      <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h14a1 1 0 110 2H3a1 1 0 010-2zm0 5a1 1 0 011-1h14a1 1 0 110 2H3a1 1 0 010-2zm0 5a1 1 0 011-1h14a1 1 0 110 2H3a1 1 0 010-2z" clip-rule="evenodd"/></svg>
+    </button>
+  </div>
+  <div class="gv-mobile-links hidden md:hidden px-6 pb-4 flex-col gap-3">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="games.html">Games</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a><a href="tournaments.html">Tournaments</a><a href="login.php">Login</a>
+  </div>
+</nav>
+    <div class="container">
+        <form id="contactForm" class="contact-form">
+            <h2 class="text-center mb-4">Contact Us</h2>
+            <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            <div class="mb-3">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" class="form-control" id="subject" name="subject" required>
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+        </form>
+    </div>
+
+    <!-- Thank You Modal -->
+    <div class="modal fade" id="thankYouModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Thank You!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p>Thanks for contacting us! We'll get back to you soon.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const form = e.currentTarget;
+            const payload = Object.fromEntries(new FormData(form).entries());
+            try {
+                const response = await fetch('backend/php/contact.php', {
+                    method: 'POST', headers: {'Content-Type':'application/json'},
+                    body: JSON.stringify(payload)
+                });
+                const result = await response.json();
+                if (!response.ok || !result.success) throw new Error(result.message || 'Submission failed.');
+                document.querySelector('#thankYouModal .modal-body p').textContent = result.message;
+                bootstrap.Modal.getOrCreateInstance(document.getElementById('thankYouModal')).show();
+                form.reset();
+            } catch (error) {
+                alert(error.message + ' Make sure Apache and MySQL are running and the database is imported.');
+            }
+        });
+    </script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const toggle = document.querySelector('.gv-menu-toggle');
+  const mobile = document.querySelector('.gv-mobile-links');
+  if (toggle && mobile) toggle.addEventListener('click', function () {
+    const open = !mobile.classList.contains('hidden');
+    mobile.classList.toggle('hidden', open);
+    mobile.classList.toggle('flex', !open);
+    toggle.setAttribute('aria-expanded', String(!open));
+    toggle.setAttribute('aria-label', open ? 'Open navigation menu' : 'Close navigation menu');
+  });
+});
+</script>
+    <script src="assets/js/auth-navbar.js" defer></script>
+</body>
+</html>

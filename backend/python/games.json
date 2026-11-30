@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "name": "League of Legends",
+    "category": "MOBA",
+    "short_description": "MOBA · Competitive multiplayer",
+    "description": "League of Legends is a team-based strategy game where two teams of five champions battle to destroy the opposing team's base. Choose champions, master abilities, and coordinate with teammates.",
+    "rating": 4.5,
+    "website": "https://www.leagueoflegends.com/",
+    "image": "assets/images/games/lol-thumb.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Valorant",
+    "category": "Tactical hero-based FPS",
+    "short_description": "Tactical hero-based FPS",
+    "description": "VALORANT is a tactical 5v5 shooter where precise gunplay meets agents with unique abilities. Coordinate attacks, defend sites, and outsmart the opposing team.",
+    "rating": 4.7,
+    "website": "https://playvalorant.com/",
+    "image": "assets/images/games/valorant-thumb.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Minecraft",
+    "category": "Sandbox",
+    "short_description": "Sandbox · Survival · Creative",
+    "description": "Minecraft is a sandbox adventure where you explore procedurally generated worlds, gather resources, build anything you imagine, and survive against hostile creatures. Play solo or with friends.",
+    "rating": 4.8,
+    "website": "https://www.minecraft.net/",
+    "image": "assets/images/games/minecraft-thumb.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Fortnite",
+    "category": "Battle royale",
+    "short_description": "Battle royale · Multiplayer",
+    "description": "Fortnite is a free-to-play battle royale where players compete to be the last one standing. Build, shoot, explore, and enjoy constantly changing seasons and game modes.",
+    "rating": 4.6,
+    "website": "https://www.fortnite.com/",
+    "image": "assets/images/games/fortnite-thumb.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Counter-Strike 2",
+    "category": "Competitive tactical FPS",
+    "short_description": "Competitive tactical FPS",
+    "description": "Counter-Strike 2 is a competitive tactical shooter built around teamwork, precision, and strategy. Two teams face off in objective-based rounds where every decision matters.",
+    "rating": 4.7,
+    "website": "https://store.steampowered.com/app/730/",
+    "image": "assets/images/games/cs2-thumb.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Apex Legends",
+    "category": "Hero battle royale",
+    "short_description": "Hero battle royale · Multiplayer",
+    "description": "Apex Legends is a squad-based battle royale featuring distinctive Legends, fast movement, and tactical team abilities. Choose your squad and fight to become champions.",
+    "rating": 4.5,
+    "website": "https://www.ea.com/games/apex-legends",
+    "image": "assets/images/games/apex-legends-thumb.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Dota 2",
+    "category": "MOBA",
+    "short_description": "MOBA · Strategy",
+    "description": "Dota 2 is a deep competitive strategy game in which two teams of five heroes battle to destroy the enemy Ancient. Draft heroes, develop builds, and coordinate team fights.",
+    "rating": 4.6,
+    "website": "https://www.dota2.com/",
+    "image": "assets/images/games/dota2-thumb.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Marvel Rivals",
+    "category": "Superhero team-based shooter",
+    "short_description": "Superhero team-based shooter",
+    "description": "Marvel Rivals is a team-based PvP shooter featuring Marvel heroes and villains. Assemble a squad, combine character abilities, and fight across destructible battlefields.",
+    "rating": 4.5,
+    "website": "https://www.marvelrivals.com/",
+    "image": "assets/images/games/marvel-rivals-thumb.jpg"
+  },
+  {
+    "id": 9,
+    "name": "PUBG: Battlegrounds",
+    "category": "Battle royale",
+    "short_description": "Battle royale · Tactical survival",
+    "description": "PUBG: Battlegrounds drops players onto large maps where they scavenge equipment, plan rotations, and fight to survive. Positioning and teamwork are essential.",
+    "rating": 4.4,
+    "website": "https://pubg.com/",
+    "image": "assets/images/games/pubg-thumb.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Warframe",
+    "category": "Online action RPG",
+    "short_description": "Online action RPG · Co-op",
+    "description": "Warframe is an online action game in which you control powerful biomechanical warriors. Complete missions, collect gear, customise your Warframe, and explore a science-fiction universe.",
+    "rating": 4.7,
+    "website": "https://www.warframe.com/",
+    "image": "assets/images/games/warframe-thumb.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Dead by Daylight",
+    "category": "Asymmetric multiplayer horror",
+    "short_description": "Asymmetric multiplayer horror",
+    "description": "Dead by Daylight is a four-versus-one horror game. Survivors work together to repair generators and escape while a Killer hunts them using unique powers.",
+    "rating": 4.4,
+    "website": "https://deadbydaylight.com/",
+    "image": "assets/images/games/dead-by-daylight-thumb.jpg"
+  },
+  {
+    "id": 12,
+    "name": "HELLDIVERS 2",
+    "category": "Co-op PvE shooter",
+    "short_description": "Co-op PvE shooter",
+    "description": "HELLDIVERS 2 is a cooperative third-person shooter where squads fight hostile alien forces. Complete dangerous missions, call in powerful stratagems, and survive together.",
+    "rating": 4.5,
+    "website": "https://www.playstation.com/games/helldivers-2/",
+    "image": "assets/images/games/helldivers-2-thumb.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Grand Theft Auto V",
+    "category": "Open-world action",
+    "short_description": "Open-world action · Online multiplayer",
+    "description": "Grand Theft Auto V follows three criminals across Los Santos. Explore the open world, complete story missions, and enter GTA Online for a huge range of multiplayer activities.",
+    "rating": 4.8,
+    "website": "https://www.rockstargames.com/gta-v",
+    "image": "assets/images/games/gta-v-thumb.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Rocket League",
+    "category": "Sports",
+    "short_description": "Sports · Vehicular football",
+    "description": "Rocket League combines football with rocket-powered cars. Compete in fast-paced matches, master aerial manoeuvres, and team up with friends in casual or competitive modes.",
+    "rating": 4.6,
+    "website": "https://www.rocketleague.com/",
+    "image": "assets/images/games/rocket-league-thumb.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Overwatch 2",
+    "category": "Team-based hero shooter",
+    "short_description": "Team-based hero shooter",
+    "description": "Overwatch 2 is a team-based shooter featuring a diverse roster of heroes with distinct weapons and abilities. Work together to capture objectives and secure victories.",
+    "rating": 4.2,
+    "website": "https://overwatch.blizzard.com/",
+    "image": "assets/images/games/overwatch-2-thumb.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Tom Clancy's Rainbow Six Siege",
+    "category": "Tactical FPS",
+    "short_description": "Tactical FPS · Team multiplayer",
+    "description": "Rainbow Six Siege is a tactical shooter focused on close-quarters combat, destructible environments, and operator abilities. Attackers and defenders must communicate and plan every move.",
+    "rating": 4.5,
+    "website": "https://www.ubisoft.com/game/rainbow-six/siege",
+    "image": "assets/images/games/rainbow-six-siege-thumb.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Stardew Valley",
+    "category": "Farming",
+    "short_description": "Farming · Life simulation · Co-op",
+    "description": "Stardew Valley lets you build a farm, grow crops, raise animals, fish, explore caves, and become part of a welcoming town. Play at your own pace or share a farm with friends.",
+    "rating": 4.8,
+    "website": "https://www.stardewvalley.net/",
+    "image": "assets/images/games/stardew-valley-thumb.jpg"
+  },
+  {
+    "id": 18,
+    "name": "It Takes Two",
+    "category": "Co-op platform adventure",
+    "short_description": "Co-op platform adventure",
+    "description": "It Takes Two is a cooperative adventure designed for two players. Solve inventive puzzles, master changing gameplay mechanics, and follow a heartfelt story about a couple learning to work together.",
+    "rating": 4.7,
+    "website": "https://www.ea.com/games/it-takes-two",
+    "image": "assets/images/games/it-takes-two-thumb.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Resident Evil 4",
+    "category": "Survival horror",
+    "short_description": "Survival horror · Action",
+    "description": "Resident Evil 4 follows agent Leon S. Kennedy on a mission to rescue the President's daughter. Explore hostile locations, manage scarce resources, and survive terrifying encounters.",
+    "rating": 4.8,
+    "website": "https://www.residentevil.com/re4/",
+    "image": "assets/images/games/resident-evil-4-thumb.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Hogwarts Legacy",
+    "category": "Open-world fantasy RPG",
+    "short_description": "Open-world fantasy RPG",
+    "description": "Hogwarts Legacy is an open-world action RPG set in the Wizarding World. Attend classes, learn spells, explore Hogwarts and its surroundings, and uncover an ancient mystery.",
+    "rating": 4.5,
+    "website": "https://www.hogwartslegacy.com/",
+    "image": "assets/images/games/hogwarts-legacy-thumb.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Forza Horizon 5",
+    "category": "Open-world racing",
+    "short_description": "Open-world racing",
+    "description": "Forza Horizon 5 takes you across a vibrant open-world version of Mexico. Collect cars, race through varied landscapes, customise vehicles, and take part in driving events.",
+    "rating": 4.7,
+    "website": "https://forza.net/horizon",
+    "image": "assets/images/games/forza-horizon-5-thumb.jpg"
+  },
+  {
+    "id": 22,
+    "name": "The Last of Us Part I",
+    "category": "Story-driven action",
+    "short_description": "Story-driven action · Survival",
+    "description": "The Last of Us Part I follows Joel and Ellie through a dangerous post-apocalyptic world. Combine stealth, exploration, and intense combat in a character-driven survival story.",
+    "rating": 4.8,
+    "website": "https://www.playstation.com/games/the-last-of-us-part-i/",
+    "image": "assets/images/games/the-last-of-us-part-1-thumb.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Genshin Impact",
+    "category": "Open-world action RPG",
+    "short_description": "Open-world action RPG · Gacha",
+    "description": "Genshin Impact is an open-world action RPG set in Teyvat. Explore nations, solve puzzles, build a party of characters, and combine elemental abilities in fast-paced combat.",
+    "rating": 4.7,
+    "website": "https://genshin.hoyoverse.com/",
+    "image": "assets/images/games/genshin-impact-thumb.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Honkai: Star Rail",
+    "category": "Turn-based sci-fi RPG",
+    "short_description": "Turn-based sci-fi RPG · Gacha",
+    "description": "Honkai: Star Rail is a turn-based role-playing game that follows the Trailblazer aboard the Astral Express. Travel between worlds, build character teams, and take on strategic battles.",
+    "rating": 4.7,
+    "website": "https://hsr.hoyoverse.com/",
+    "image": "assets/images/games/honkai-star-rail-thumb.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Zenless Zone Zero",
+    "category": "Urban fantasy action RPG",
+    "short_description": "Urban fantasy action RPG · Gacha",
+    "description": "Zenless Zone Zero is an urban fantasy action RPG set in New Eridu. Build a squad of Agents, master stylish real-time combat, and explore dangerous Hollows.",
+    "rating": 4.6,
+    "website": "https://zenless.hoyoverse.com/",
+    "image": "assets/images/games/zenless-zone-zero-thumb.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Wuthering Waves",
+    "category": "Open-world action RPG",
+    "short_description": "Open-world action RPG · Gacha",
+    "description": "Wuthering Waves is an open-world action RPG set in a post-apocalyptic world. Explore vast landscapes, collect Resonators, and master combat built around dodges, counters, and character switching.",
+    "rating": 4.6,
+    "website": "https://wutheringwaves.kurogames.com/",
+    "image": "assets/images/games/wuthering-waves-thumb.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Limbus Company",
+    "category": "Turn-based strategy RPG",
+    "short_description": "Turn-based strategy RPG · Gacha",
+    "description": "Limbus Company is a dark role-playing game from Project Moon. Lead a team of Sinners through strange locations, manage complex combat encounters, and uncover a grim story.",
+    "rating": 4.5,
+    "website": "https://limbuscompany.com/",
+    "image": "assets/images/games/limbus-company-thumb.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Neverness to Everness",
+    "category": "Open-world supernatural action RPG",
+    "short_description": "Open-world supernatural action RPG · Gacha",
+    "description": "Neverness to Everness is an urban supernatural open-world RPG set in the city of Hethereau. Explore a modern city, investigate anomalies, and assemble a team of unusual characters.",
+    "rating": 4.3,
+    "website": "https://nte.perfectworld.com/",
+    "image": "assets/images/games/neverness-to-everness-thumb.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Arknights",
+    "category": "Tower defence strategy RPG",
+    "short_description": "Tower defence strategy RPG · Gacha",
+    "description": "Arknights is a tactical tower defence RPG set in a world facing a devastating catastrophe. Recruit Operators, plan deployments, and defend each battlefield with carefully built teams.",
+    "rating": 4.6,
+    "website": "https://www.arknights.global/",
+    "image": "assets/images/games/arknights-thumb.jpg"
+  },
+  {
+    "id": 30,
+    "name": "GODDESS OF VICTORY: NIKKE",
+    "category": "Sci-fi shooter RPG",
+    "short_description": "Sci-fi shooter RPG · Gacha",
+    "description": "NIKKE is a sci-fi action RPG where you command a squad of android soldiers in battles against invading machines. Collect characters, build teams, and uncover a dramatic story.",
+    "rating": 4.5,
+    "website": "https://nikke-en.com/",
+    "image": "assets/images/games/nikke-thumb.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Reverse: 1999",
+    "category": "Time-travel turn-based RPG",
+    "short_description": "Time-travel turn-based RPG · Gacha",
+    "description": "Reverse: 1999 is a time-travel fantasy RPG with turn-based combat and a distinctive art style. Follow the Timekeeper across different eras and recruit Arcanists to face the Storm.",
+    "rating": 4.5,
+    "website": "https://re1999.bluepoch.com/",
+    "image": "assets/images/games/reverse-1999-thumb.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Blue Archive",
+    "category": "Anime tactical RPG",
+    "short_description": "Anime tactical RPG · Gacha",
+    "description": "Blue Archive is a character-collecting RPG set in the academy city of Kivotos. Guide students through missions, build squads, and uncover stories across its many schools.",
+    "rating": 4.4,
+    "website": "https://bluearchive.nexon.com/",
+    "image": "assets/images/games/blue-archive-thumb.jpg"
+  },
+  {
+    "id": 33,
+    "name": "AFK Journey",
+    "category": "Fantasy idle RPG",
+    "short_description": "Fantasy idle RPG · Gacha",
+    "description": "AFK Journey is a fantasy role-playing adventure featuring strategic team building, exploration, and idle progression. Recruit heroes, travel through Esperia, and take on tactical encounters.",
+    "rating": 4.4,
+    "website": "https://afkjourney.farlightgames.com/",
+    "image": "assets/images/games/afk-journey-thumb.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Punishing: Gray Raven",
+    "category": "Fast-paced action RPG",
+    "short_description": "Fast-paced action RPG · Gacha",
+    "description": "Punishing: Gray Raven is a sci-fi action RPG featuring squad-based combat and precise character switching. Lead Constructs against a machine-corrupting virus and master stylish combat sequences.",
+    "rating": 4.5,
+    "website": "https://pgr.kurogame.net/",
+    "image": "assets/images/games/punishing-gray-raven-thumb.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Fate/Grand Order",
+    "category": "Turn-based fantasy RPG",
+    "short_description": "Turn-based fantasy RPG · Gacha",
+    "description": "Fate/Grand Order is a story-focused turn-based RPG in which Masters summon heroic spirits and travel through different eras to protect human history.",
+    "rating": 4.5,
+    "website": "https://fate-go.us/",
+    "image": "assets/images/games/fate-grand-order-thumb.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Brown Dust 2",
+    "category": "Fantasy tactical RPG",
+    "short_description": "Fantasy tactical RPG · Gacha",
+    "description": "Brown Dust 2 is a fantasy RPG featuring turn-based battles, character collection, and story-driven adventures. Build a team and use positioning and skills to overcome encounters.",
+    "rating": 4.3,
+    "website": "https://www.browndust2.com/",
+    "image": "assets/images/games/brown-dust-2-thumb.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Girls' Frontline 2: Exilium",
+    "category": "Tactical turn-based RPG",
+    "short_description": "Tactical turn-based RPG · Gacha",
+    "description": "Girls' Frontline 2: Exilium is a tactical RPG featuring squad-based battles on grid maps. Command T-Dolls, use cover and positioning, and follow a post-apocalyptic science-fiction story.",
+    "rating": 4.3,
+    "website": "https://gf2exilium.sunborngame.com/",
+    "image": "assets/images/games/girls-frontline-2-thumb.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Arknights: Endfield",
+    "category": "3D action RPG",
+    "short_description": "3D action RPG · Strategy · Gacha",
+    "description": "Arknights: Endfield expands the Arknights universe with 3D real-time combat, exploration, squad management, and industrial base-building on the frontier world of Talos-II.",
+    "rating": 4.3,
+    "website": "https://endfield.gryphline.com/",
+    "image": "assets/images/games/arknights-endfield-thumb.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Love and Deepspace",
+    "category": "Romance",
+    "short_description": "Romance · Sci-fi · Character collection",
+    "description": "Love and Deepspace is a sci-fi romance game combining character-driven storytelling, interactive moments, and action sequences. Discover mysteries while building relationships with its characters.",
+    "rating": 4.4,
+    "website": "https://loveanddeepspace.infoldgames.com/",
+    "image": "assets/images/games/love-and-deepspace-thumb.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Pokémon TCG Pocket",
+    "category": "Digital trading card game",
+    "short_description": "Digital trading card game · Collection",
+    "description": "Pokémon TCG Pocket brings the Pokémon Trading Card Game to mobile with digital card collecting, deck building, and quick battles. Open booster packs and build a collection of illustrated cards.",
+    "rating": 4.4,
+    "website": "https://tcgpocket.pokemon.com/",
+    "image": "assets/images/games/pokemon-tcg-pocket-thumb.jpg"
+  }
+]

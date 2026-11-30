@@ -1,0 +1,30 @@
+GAMEVERSE - QUICK START
+
+1) Extract the GameVerse_Hybrid folder into C:\xampp\htdocs\
+2) Open XAMPP Control Panel and start Apache + MySQL.
+3) Visit http://localhost/phpmyadmin and import:
+   GameVerse_Hybrid\database\schema.sql
+4) Open http://localhost/GameVerse_Hybrid/
+
+Use the localhost URL, not file://.
+
+DEFAULT DATABASE SETTINGS:
+backend/php/config.php
+DB: gameverse | User: root | Password: (blank)
+
+The 40-game catalogue, navigation, game details modal, category filters,
+browser-local shop demo cart, contact form, login/register/logout, and
+tournament registration flow are included.
+
+OPTIONAL PYTHON API:
+Open PowerShell:
+cd C:\xampp\htdocs\GameVerse_Hybrid\backend\python
+py -m pip install -r requirements.txt
+py app.py
+
+Then open http://127.0.0.1:5000/api/health
+
+IMPORTANT:
+Shop cart is a demo cart only; no payment/checkout is connected.
+Tournament schedule/prize details are sample content.
+Some remote artwork and CDN styling require internet access.

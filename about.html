@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameVerse - About Us</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/swiper@8/swiper-bundle.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #0a0a1a, #1a1a2e);
+            font-family: 'Arial', sans-serif;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .glassmorphic-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.125);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            border-radius: 12px;
+        }
+
+        .neon-border {
+            border: 2px solid;
+            border-image: linear-gradient(45deg, #ff00ff, #00ffff);
+            border-image-slice: 1;
+        }
+
+        .team-card {
+            background: linear-gradient(135deg, rgba(20,20,40,0.8), rgba(30,30,60,0.8));
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .team-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+
+        .team-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+        }
+
+        .review-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .star-rating {
+            color: #ffd700;
+            font-size: 1.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .flex-col-mobile {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body class="bg-black">
+    <!-- Navigation (Same as Home Page) -->
+    <nav class="gv-nav fixed top-0 left-0 w-full z-50 glassmorphic-card" aria-label="Main navigation">
+  <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+    <a href="index.html" class="flex items-center" aria-label="GameVerse home"><img src="assets/images/logo.png" alt="GameVerse Logo" class="h-12 px-3"></a>
+    <div class="gv-nav-links hidden md:flex items-center space-x-6">
+      <a href="index.html" class="text-white hover:text-purple-300 transition">Home</a>
+      <a href="about.html" class="text-white hover:text-purple-300 transition">About</a>
+      <a href="games.html" class="text-white hover:text-purple-300 transition">Games</a>
+      <a href="shop.html" class="text-white hover:text-purple-300 transition">Shop</a>
+      <a href="contact.html" class="text-white hover:text-purple-300 transition">Contact</a>
+      <a href="tournaments.html" class="text-white hover:text-purple-300 transition">Tournaments</a>
+      <a href="login.php" class="bg-purple-600 text-white px-4 py-2 rounded-full hover:bg-purple-700 transition">Login</a>
+    </div>
+    <button type="button" class="gv-menu-toggle md:hidden text-white p-2" aria-expanded="false" aria-label="Open navigation menu">
+      <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h14a1 1 0 110 2H3a1 1 0 010-2zm0 5a1 1 0 011-1h14a1 1 0 110 2H3a1 1 0 010-2zm0 5a1 1 0 011-1h14a1 1 0 110 2H3a1 1 0 010-2z" clip-rule="evenodd"/></svg>
+    </button>
+  </div>
+  <div class="gv-mobile-links hidden md:hidden px-6 pb-4 flex-col gap-3">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="games.html">Games</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a><a href="tournaments.html">Tournaments</a><a href="login.php">Login</a>
+  </div>
+</nav>
+
+    <!-- About Us Section -->
+    <main class="pt-20">
+        <section class="container mx-auto px-4 py-16">
+            <div class="flex flex-col md:flex-row items-center space-y-8 md:space-y-0 md:space-x-12">
+                <div class="w-full md:w-1/2">
+                    <img src="assets/images/about.png" alt="GameVerse Story" class="rounded-2xl neon-border">
+                </div>
+                <div class="w-full md:w-1/2 glassmorphic-card p-8">
+                    <h2 class="text-4xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-600">
+                        About GameVerse
+                    </h2>
+                    <p class="text-gray-300 leading-relaxed">
+                        GameVerse is more than just a gaming platform—it's a revolutionary ecosystem where gamers transcend boundaries. Founded by passionate gaming enthusiasts, we believe in creating immersive experiences that connect players across the globe. Our mission is to transform gaming from a solitary activity into a vibrant, interactive community.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision and Ethics Section -->
+        <section class="container mx-auto px-4 py-16">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">Our Vision & Ethics</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="glassmorphic-card p-6 text-center">
+                    <h3 class="text-2xl font-bold mb-4 text-purple-400">Inclusive Gaming</h3>
+                    <p class="text-gray-300">We champion diversity, ensuring every gamer feels welcome and represented.</p>
+                </div>
+                <div class="glassmorphic-card p-6 text-center">
+                    <h3 class="text-2xl font-bold mb-4 text-purple-400">Ethical Competition</h3>
+                    <p class="text-gray-300">Fair play, respect, and integrity are the cornerstones of our competitive ecosystem.</p>
+                </div>
+                <div class="glassmorphic-card p-6 text-center">
+                    <h3 class="text-2xl font-bold mb-4 text-purple-400">Continuous Innovation</h3>
+                    <p class="text-gray-300">We constantly push technological boundaries to enhance gaming experiences.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section class="container mx-auto px-4 py-16">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">What Gamers Say</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="review-card">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 rounded-full mr-4 overflow-hidden">
+                            <img src="assets/images/insta1.png" alt="Reviewer" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white">Alex Rodriguez</h4>
+                            <div class="star-rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"GameVerse transformed my gaming experience. The tournaments are epic, and the community is incredibly supportive!"</p>
+                </div>
+                <div class="review-card">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 rounded-full mr-4 overflow-hidden">
+                            <img src="assets/images/insta2.png" alt="Reviewer" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white">Sarah Chen</h4>
+                            <div class="star-rating">★★★★☆</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"Love the diverse character roster and competitive gameplay. GameVerse feels like home!"</p>
+                </div>
+                <div class="review-card">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 rounded-full mr-4 overflow-hidden">
+                            <img src="assets/images/insta3.png" alt="Reviewer" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white">Marcus Thompson</h4>
+                            <div class="star-rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"Unbelievable platform! The shop, tournaments, and community engagement are top-notch."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Team Section -->
+        <section class="container mx-auto px-4 py-16">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">Meet Our Team</h2>
+            <div class="swiper team-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide team-card">
+                        <img src="assets/images/match1.png" alt="Team Member">
+                        <div class="p-4 text-center">
+                            <h3 class="text-xl font-bold text-purple-400">Emma Carter</h3>
+                            <p class="text-gray-300">Founder & Creative Director</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-card">
+                        <img src="assets/images/match2.png" alt="Team Member">
+                        <div class="p-4 text-center">
+                            <h3 class="text-xl font-bold text-purple-400">Alex Wong</h3>
+                            <p class="text-gray-300">Chief Technology Officer</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-card">
+                        <img src="assets/images/match3.png" alt="Team Member">
+                        <div class="p-4 text-center">
+                            <h3 class="text-xl font-bold text-purple-400">Sophia Patel</h3>
+                            <p class="text-gray-300">Head of Community</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-card">
+                        <img src="assets/images/match4.png" alt="Team Member">
+                        <div class="p-4 text-center">
+                            <h3 class="text-xl font-bold text-purple-400">Rafael Santos</h3>
+                            <p class="text-gray-300">Game Design Lead</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide team-card">
+                        <img src="assets/images/match5.png" alt="Team Member">
+                        <div class="p-4 text-center">
+                            <h3 class="text-xl font-bold text-purple-400">Lena Kowalski</h3>
+                            <p class="text-gray-300">Marketing & Partnerships</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black border-t border-gray-800 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">&copy; 2024 GameVerse. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof Swiper !== 'undefined' && document.querySelector('.team-swiper')) new Swiper('.team-swiper', {
+                slidesPerView: 1,
+                spaceBetween: 10,
+                breakpoints: {
+                    640: {
+                        slidesPerView: 2,
+                        spaceBetween: 20
+                    },
+                    768: {
+                        slidesPerView: 3,
+                        spaceBetween: 30
+                    },
+                    1024: {
+                        slidesPerView: 4,
+                        spaceBetween: 40
+                    }
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev'
+                }
+            });
+        });
+    </script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const toggle = document.querySelector('.gv-menu-toggle');
+  const mobile = document.querySelector('.gv-mobile-links');
+  if (toggle && mobile) toggle.addEventListener('click', function () {
+    const open = !mobile.classList.contains('hidden');
+    mobile.classList.toggle('hidden', open);
+    mobile.classList.toggle('flex', !open);
+    toggle.setAttribute('aria-expanded', String(!open));
+    toggle.setAttribute('aria-label', open ? 'Open navigation menu' : 'Close navigation menu');
+  });
+});
+</script>
+    <script src="assets/js/auth-navbar.js" defer></script>
+</body>
+</html>

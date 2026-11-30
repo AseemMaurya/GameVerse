@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameVerse - Ultimate Gaming Experience</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #0a0a1a, #1a1a2e);
+            font-family: 'Arial', sans-serif;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        #miles {
+            position: absolute;
+            width: 30%;
+            top: -142px;
+            right: -65px;
+        }
+
+        .glassmorphic-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.125);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            border-radius: 12px;
+        }
+
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 107%, rgba(255,255,255,0.1) 0%, rgba(0,0,0,0.6) 100%);
+            z-index: 1;
+        }
+
+        .character-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 12px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        background: linear-gradient(135deg, rgba(20,20,40,0.8), rgba(30,30,60,0.8));
+        box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    .character-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    }
+
+    .character-card img {
+        width: 100%;
+        height: 350px;  /* Increased height */
+        object-fit: cover;
+        transition: transform 0.3s ease;
+    }
+
+    .character-card:hover img {
+        transform: scale(1.1);  /* Slight zoom on hover */
+    }
+
+    .character-card .description {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.5), transparent);
+        padding: 20px;
+        color: white;
+        z-index: 2;
+    }
+
+    .character-card h3 {
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin-bottom: 6px;
+        color: #9b51e0;  /* Purple highlight for title */
+    }
+
+    .character-card p {
+        color: #a0aec0;  /* Softer text color for description */
+        font-size: 1rem;
+    }
+
+        .neon-border {
+            border: 2px solid;
+            border-image: linear-gradient(45deg, #ff00ff, #00ffff);
+            border-image-slice: 1;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+
+        @media (max-width: 768px) {
+            #miles {
+                display: none;
+            }
+
+            .hero-section {
+                padding-top: 100px;
+            }
+
+            .text-center {
+                text-align: left;
+            }
+
+            .flex.justify-center {
+                justify-content: flex-start;
+            }
+        }
+    </style>
+</head>
+<body class="bg-black">
+    <nav class="gv-nav fixed top-0 left-0 w-full z-50 glassmorphic-card" aria-label="Main navigation">
+  <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+    <a href="index.html" class="flex items-center" aria-label="GameVerse home"><img src="assets/images/logo.png" alt="GameVerse Logo" class="h-12 px-3"></a>
+    <div class="gv-nav-links hidden md:flex items-center space-x-6">
+      <a href="index.html" class="text-white hover:text-purple-300 transition">Home</a>
+      <a href="about.html" class="text-white hover:text-purple-300 transition">About</a>
+      <a href="games.html" class="text-white hover:text-purple-300 transition">Games</a>
+      <a href="shop.html" class="text-white hover:text-purple-300 transition">Shop</a>
+      <a href="contact.html" class="text-white hover:text-purple-300 transition">Contact</a>
+      <a href="tournaments.html" class="text-white hover:text-purple-300 transition">Tournaments</a>
+      <a href="login.php" class="bg-purple-600 text-white px-4 py-2 rounded-full hover:bg-purple-700 transition">Login</a>
+    </div>
+    <button type="button" class="gv-menu-toggle md:hidden text-white p-2" aria-expanded="false" aria-label="Open navigation menu">
+      <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h14a1 1 0 110 2H3a1 1 0 010-2zm0 5a1 1 0 011-1h14a1 1 0 110 2H3a1 1 0 010-2zm0 5a1 1 0 011-1h14a1 1 0 110 2H3a1 1 0 010-2z" clip-rule="evenodd"/></svg>
+    </button>
+  </div>
+  <div class="gv-mobile-links hidden md:hidden px-6 pb-4 flex-col gap-3">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="games.html">Games</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a><a href="tournaments.html">Tournaments</a><a href="login.php">Login</a>
+  </div>
+</nav>
+
+    <main>
+        <section class="hero-section relative">
+            <div class="hero-overlay"></div>
+            <div class="container mx-auto px-4 relative z-10">
+                <div style="position: relative;" class="text-center">
+                    <img id="miles" src="assets/images/miles.png" />
+                    <h1 class="text-6xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-600">
+                        Unleash Your Gaming Potential
+                    </h1>
+                    <img style="position: absolute; width: 30%;" src="assets/images/homescrrenChar.png" />
+                    <p class="text-xl mb-10 text-gray-300">
+                        Explore Infinite Worlds, Compete in Epic Battles, Shop Exclusive Gear
+                    </p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="games.html" class="px-8 py-3 bg-purple-600 text-white rounded-full hover:bg-purple-700 transition pulse-animation">
+                            Explore Games
+                        </a>
+                        <a href="tournaments.html" class="px-8 py-3 border border-white text-white rounded-full hover:bg-white hover:text-black transition">
+                            Join Tournament
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-4 py-16">
+          <h2 class="text-4xl font-bold text-center mb-12 text-white">Featured Characters</h2>
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+              <div class="character-card">
+                  <img src="assets/images/card1home.png" alt="Cyber Ninja">
+                  <div class="description">
+                      <h3>Cyber Ninja</h3>
+                      <p>Futuristic Warrior with Advanced Tech</p>
+                  </div>
+              </div>
+              <div class="character-card">
+                  <img src="assets/images/card2home.png" alt="Mystic Archer">
+                  <div class="description">
+                      <h3>Mystic Archer</h3>
+                      <p>Fantasy Marksman with Magical Precision</p>
+                  </div>
+              </div>
+              <div class="character-card">
+                  <img src="assets/images/card3home.png" alt="Galactic Commander">
+                  <div class="description">
+                      <h3>Galactic Commander</h3>
+                      <p>Strategic Space Leader Commanding Starfleets</p>
+                  </div>
+              </div>
+              <div class="character-card">
+                  <img src="assets/images/card4home.png" alt="Quantum Assassin">
+                  <div class="description">
+                      <h3>Quantum Assassin</h3>
+                      <p>Stealth Expert Bending Space and Time</p>
+                  </div>
+              </div>
+          </div>
+      </section>
+    </main>
+
+    <footer class="bg-black border-t border-gray-800 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">&copy; 2024 GameVerse. All Rights Reserved.</p>
+        </div>
+    </footer>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const toggle = document.querySelector('.gv-menu-toggle');
+  const mobile = document.querySelector('.gv-mobile-links');
+  if (toggle && mobile) toggle.addEventListener('click', function () {
+    const open = !mobile.classList.contains('hidden');
+    mobile.classList.toggle('hidden', open);
+    mobile.classList.toggle('flex', !open);
+    toggle.setAttribute('aria-expanded', String(!open));
+    toggle.setAttribute('aria-label', open ? 'Open navigation menu' : 'Close navigation menu');
+  });
+});
+</script>
+    <script src="assets/js/auth-navbar.js" defer></script>
+</body>
+</html>
